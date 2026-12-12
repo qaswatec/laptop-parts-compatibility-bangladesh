@@ -34,4 +34,6 @@ Found a mistake or a model that is missing? Open an issue here, or contact QASWA
 - Hotline: 01701-669401
 - Website: https://qaswatec.com
 
-You are free to use this list. If you publish it or build on it, please credit QASWATEC with a link to https://qaswatec.com.
+## License
+
+This list is licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, share and build on it, including commercially, as long as you credit QASWATEC and link to https://qaswatec.com.
